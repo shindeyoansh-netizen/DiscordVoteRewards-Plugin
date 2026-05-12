@@ -1,0 +1,18 @@
+discord:
+  token: "PUT_BOT_TOKEN_HERE"
+  guild-id: "YOUR_GUILD_ID"
+
+cooldown-hours: 24
+
+broadcast:
+  enabled: true
+  message: "&a%player% voted and received rewards!"
+
+titles:
+  enabled: true
+  title: "&6Vote Rewards"
+  subtitle: "&aThanks for supporting the server!"
+
+sounds:
+  enabled: true
+  sound: "ENTITY_PLAYER_LEVELUP"

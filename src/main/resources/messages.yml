@@ -1,0 +1,37 @@
+prefix: "&8[&6DiscordVoteRewards&8] "
+no-permission: "&cYou do not have permission to use this command."
+player-only: "&cOnly players can use this command."
+reload: "&aDiscordVoteRewards reloaded successfully."
+invalid-number: "&cPlease enter a valid number."
+invalid-reward-id: "&cNo reward exists with ID &e%id%&c."
+empty-hand: "&cHold the item you want to add as a reward."
+item-added: "&aAdded item reward &e#%id% &7x%amount%&a."
+money-added: "&aAdded money reward &e#%id% &7$%amount%&a."
+command-added: "&aAdded command reward &e#%id%&a."
+reward-removed: "&aRemoved reward &e#%id%&a."
+rewards-empty: "&eNo rewards configured yet."
+rewards-header: "&6Configured vote rewards:"
+reward-line: "&e#%id% &7- &f%description%"
+vote-chat: "&aYou received your Discord vote rewards. Thank you!"
+
+discord:
+  success:
+    title: "Vote rewards claimed"
+    description: "%player% received their rewards in-game."
+    color: 0x57F287
+  cooldown:
+    title: "You are on cooldown"
+    description: "You can vote again in %cooldown%."
+    color: 0xFEE75C
+  offline:
+    title: "Player is offline"
+    description: "%player% must be online to receive rewards."
+    color: 0xED4245
+  invalid-player:
+    title: "Invalid player"
+    description: "That Minecraft player could not be found."
+    color: 0xED4245
+  error:
+    title: "Reward claim failed"
+    description: "An internal error occurred. Please contact staff."
+    color: 0xED4245

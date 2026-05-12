@@ -1,0 +1,17 @@
+name: DiscordVoteRewards
+version: '${version}'
+main: org.votereward.discordvoterewards.DiscordVoteRewardsPlugin
+api-version: '1.21.8'
+load: POSTWORLD
+authors: [VoteReward]
+description: Discord slash-command vote rewards for Paper servers.
+softdepend: [Vault, PlaceholderAPI]
+commands:
+  votebot:
+    description: Manage Discord vote rewards.
+    usage: /votebot <additem|reward|rewards|removereward|reload>
+    permission: discordvoterewards.admin
+permissions:
+  discordvoterewards.admin:
+    description: Allows managing Discord vote rewards.
+    default: op
